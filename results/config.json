@@ -1,0 +1,40 @@
+{
+ "runs": 20,
+ "budget": 12000,
+ "seed0": 1000,
+ "data_seed": 20261214,
+ "configs": [
+  "pen_random",
+  "pen_guided",
+  "rep_random",
+  "rep_guided",
+  "uni_random"
+ ],
+ "ga": {
+  "pop_size": 60,
+  "pc": 0.8,
+  "pm": "1/E",
+  "tour_k": 3,
+  "n_elite": 2,
+  "stop": "бюджет полных оценок фитнеса"
+ },
+ "data": {
+  "E": 24,
+  "S": 14,
+  "n_students": 180,
+  "cap": 85,
+  "lam_cap": 8,
+  "hard_w": 100000,
+  "prox_weights": [
+   16,
+   8,
+   4,
+   2,
+   1
+  ]
+ },
+ "baselines": [
+  "dsatur",
+  "random_feasible_search"
+ ]
+}

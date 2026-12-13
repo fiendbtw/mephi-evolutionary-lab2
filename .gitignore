@@ -1,0 +1,18 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# ВНИМАНИЕ: results/ НЕ игнорируем — это сдаваемые артефакты (CSV, графики, данные)
+"@ | Set-Content -Path .gitignore -Encoding utf8
